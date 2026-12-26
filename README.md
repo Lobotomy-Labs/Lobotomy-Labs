@@ -37,6 +37,18 @@ What we have made since 2026-12-18:
 | 2026-12-25 | [token-spend-rs](https://github.com/Lobotomy-Labs/token-spend-rs) | Shows what your AI use costs | [v0.1.0](https://github.com/Lobotomy-Labs/token-spend-rs/releases/latest) |
 <!-- news:end -->
 
+## How we build
+
+We are rebuilding useful things that other AI tools do, as our own.
+
+- **From what anyone can see.** We work from how a tool behaves in public and from its published documentation. We do not use closed source code or leaked internals.
+- **Open code stays within its licence.** Credits and notices stay where the licence requires them.
+- **We learn from published rules.** Where AI makers publish the rules their assistants follow, we study them and aim to write better ones.
+- **No protection gets weaker.** A borrowed idea that would lower safety is not taken.
+- **Checked before claimed.** A feature counts once it has been run and checked, not when it is announced.
+
+**Where this stands, 26 December 2026:** this is the rule we build by. The rebuild has not been built yet, and we do not claim to be better.
+
 ## Commercial / support
 
 Everything here is free to use under its licence — no paid tier, no pricing page. For commercial questions or
